@@ -107,17 +107,18 @@
 </td>
 <td width="50%" valign="top">
 
-### 👁 Color Vision Deficiency Detection & Simulation
+### 👁 Color Vision Deficiency Detector (CVDD)
 
-> REST API-based application that detects and simulates types of color blindness.
+> Security-hardened color vision screening, cross-test synthesis, and browser-local assistive simulation platform.
 
-- Real-time image processing with drag-and-drop interface
-- Protanopia, Deuteranopia, and Tritanopia simulation
-- Optimized NumPy-based pixel transformations
+- Multi-modality screening via **Ishihara**, **Farnsworth D-15** (Pointer Events + polar plot), and **Mosaic** tests with display readiness checks
+- Unified cross-test profile synthesis, **ReportLab** PDF exports, and HiDPI Canvas analytics
+- 100% browser-local **Machado (2009)** linear-sRGB Canvas simulator with 0%–100% severity interpolation
+- OWASP-hardened **Flask** & **Neon PostgreSQL** backend (strict CSP, CSRF, HMAC-SHA256 OTP, **83 pytest** passing, **Bandit** 0 issues)
 
-**Tech:** HTML • CSS • JavaScript • Flask • NumPy
+**Tech:** Python • Flask • PostgreSQL • Vanilla JS • Canvas • ReportLab • Render
 
-[![Color Vision Detection](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Himeshpopat/Color-Blindness-Detection-System)
+[![Color Vision Detection](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Himeshpopat/CBDS_project)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-46A2F1?style=flat-square&logo=render&logoColor=white)](https://color-blindness-app.onrender.com/)
 
 </td>
